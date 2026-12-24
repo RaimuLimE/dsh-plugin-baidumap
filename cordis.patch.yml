@@ -1,0 +1,6 @@
+# Mounts the Baidu Maps MCP tool plugin into the dsh profile.
+# `id` is the plugin instance id (matches `name` exported from lib/index.js);
+# `name` is the package resolved from the profile's node_modules.
+- insert:
+    - id: tool-baidumap
+      name: dsh-plugin-baidumap
