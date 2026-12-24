@@ -38,6 +38,10 @@ DeepSeek Harness 的百度地图 MCP 工具插件，把百度地图 MCP Server�
 
 ## 安装到 profile
 
+```bash
+git clone https://github.com/RaimuLimE/dsh-plugin-baidumap.git
+```
+
 在 profile 的 `package.json` 的 `dependencies` 加入（路径换成你本机克隆后的目录）：
 
 ```json

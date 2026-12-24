@@ -38,5 +38,14 @@
   },
   "scripts": {
     "selftest": "node scripts/selftest.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RaimuLimE/dsh-plugin-baidumap.git"
+  },
+  "homepage": "https://github.com/RaimuLimE/dsh-plugin-baidumap",
+  "bugs": {
+    "url": "https://github.com/RaimuLimE/dsh-plugin-baidumap/issues"
   }
 }
